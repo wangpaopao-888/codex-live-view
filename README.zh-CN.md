@@ -2,7 +2,7 @@
 
 **Codex 编程过程的实时可视化浮窗** · macOS + Windows · MIT 开源协议
 
-[English](README.md) | [下载最新版本](https://github.com/wangtao3958-lgtm/codex-live-view/releases/latest) | [MIT 许可证](LICENSE)
+[English](README.md) | [下载最新版本](https://github.com/wangpaopao-888/codex-live-view/releases/latest) | [MIT 许可证](LICENSE)
 
 ![多个真实任务浮窗的桌面效果](docs/showcase/desktop-overview.png)
 
@@ -39,7 +39,7 @@
 
 ## 安装与运行
 
-从 [Releases](https://github.com/wangtao3958-lgtm/codex-live-view/releases/latest) 下载对应系统版本。
+从 [Releases](https://github.com/wangpaopao-888/codex-live-view/releases/latest) 下载对应系统版本。
 
 - **macOS 13 或更新版本（Apple Silicon 与 Intel）**。解压通用版后打开 `Codex Live View.app`，点击菜单栏图标调整窗口数量、暂停或查看近期任务。
 - **Windows 10 / Windows 11**。需要 .NET Framework 4.8 或更新版本，解压并运行 `CodexLiveView.Windows.exe`，在系统托盘打开控制面板。Windows 版为便携程序。
